@@ -1,0 +1,13 @@
+{
+  "selected": [
+    {
+      "id": "D-04",
+      "decision": {"text": "Confirm the carrier cutover date", "source": "Decision notes D1"},
+      "next_step": {"text": "Request written carrier acceptance", "source": "Decision notes D2"}
+    },
+    {
+      "id": "R-01",
+      "next_step": {"text": "Recheck the peak-volume scanner count", "source": "Decision notes D3"}
+    }
+  ]
+}

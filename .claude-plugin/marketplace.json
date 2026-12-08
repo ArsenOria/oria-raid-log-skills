@@ -1,0 +1,14 @@
+{
+  "name": "oria-raid-log",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-raid-log",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit a sourced RAID register and prepare a decision review from explicitly selected flags."
+    }
+  ]
+}

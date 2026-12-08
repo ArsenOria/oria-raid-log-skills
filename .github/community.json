@@ -1,0 +1,66 @@
+{
+  "project": "Oria - RAID Log Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Audit open RAID records for missing review information and overdue reviews on a supplied date.",
+    "Build source-linked decision briefs from explicitly selected register flags.",
+    "Ship synthetic fixtures, exact-output evals and two live Claude Code run records."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Oria product overview",
+      "url": "https://www.oria.one/docs/what-oria-does",
+      "role": "Workflow for slide design, preview, and export through the hosted product."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Welsh Government business case guidance",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4390675b6406df58c14006/Guidance_on_Developing_Business_Cases.pdf#page=80",
+      "role": "The four RAID categories in section 11.30."
+    },
+    {
+      "name": "Association for Project Management glossary",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "role": "Project management terminology, including dependencies and issue logs."
+    },
+    {
+      "name": "Oria pricing",
+      "url": "https://www.oria.one/pricing",
+      "role": "Published plan prices and token allocations."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

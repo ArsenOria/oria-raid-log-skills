@@ -1,0 +1,7 @@
+{
+  "script": "skills/raid-log-audit/scripts/audit.py",
+  "args": [
+    "register.json"
+  ],
+  "expected": "expected.md"
+}

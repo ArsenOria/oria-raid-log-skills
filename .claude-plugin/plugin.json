@@ -1,0 +1,10 @@
+{
+  "name": "oria-raid-log",
+  "description": "Audit a sourced RAID register and prepare a decision review from explicitly selected flags.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-raid-log-skills"
+}

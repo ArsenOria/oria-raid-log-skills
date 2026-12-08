@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit this RAID register for missing owners and overdue reviews as of 2026-10-15.",
+    "Which open risks, assumptions, issues and dependencies are missing a source or review date?",
+    "Review the evidence coverage for these project RAID log records."
+  ],
+  "should_not_trigger": [
+    "Prepare a steering committee slide from my two selected RAID flags.",
+    "Recommend which supplier to pick based on this decision matrix.",
+    "Map current stakeholders by influence and interest."
+  ]
+}

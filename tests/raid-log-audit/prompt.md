@@ -1,0 +1,1 @@
+Use the raid-log-audit skill with depot-register.json. Use Read for any reference, and Bash only for its bundled Python audit.py script. Return only the complete Markdown stdout verbatim, without a code fence or introductory sentence.

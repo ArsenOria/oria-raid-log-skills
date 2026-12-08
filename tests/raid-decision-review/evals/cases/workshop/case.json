@@ -1,0 +1,8 @@
+{
+  "script": "skills/raid-decision-review/scripts/review.py",
+  "args": [
+    "register.json",
+    "selection.json"
+  ],
+  "expected": "expected.md"
+}

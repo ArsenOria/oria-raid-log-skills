@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Build a sourced decision review for selected flagged items R-01 and D-04.",
+    "Use this RAID register and selection file to prepare a steering committee slide brief.",
+    "Turn these chosen RAID flags and their recorded next steps into a meeting brief."
+  ],
+  "should_not_trigger": [
+    "Audit all open project records for missing dates and owners.",
+    "Invent mitigations for every project risk.",
+    "Create a generic PowerPoint design without my project records."
+  ]
+}

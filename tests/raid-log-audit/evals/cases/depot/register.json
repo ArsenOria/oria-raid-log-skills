@@ -1,0 +1,49 @@
+{
+  "project": "Regional depot dispatch pilot",
+  "as_of": "2026-10-15",
+  "items": [
+    {
+      "id": "R-01",
+      "category": "risk",
+      "title": "Peak volume may exceed the scanner pool",
+      "status": "open",
+      "owner": "Depot operations",
+      "review_on": "2026-10-12",
+      "source": "Pilot ledger R-01"
+    },
+    {
+      "id": "A-02",
+      "category": "assumption",
+      "title": "Night training can use the dispatch sandbox",
+      "status": "open",
+      "review_on": "2026-10-15",
+      "source": "Pilot ledger A-02"
+    },
+    {
+      "id": "I-03",
+      "category": "issue",
+      "title": "Two training rosters lack supervisor sign-off",
+      "status": "open",
+      "owner": "Training lead",
+      "review_on": "2026-10-15",
+      "source": "Pilot ledger I-03"
+    },
+    {
+      "id": "D-04",
+      "category": "dependency",
+      "title": "Carrier acceptance precedes cutover",
+      "status": "open",
+      "owner": "Carrier liaison",
+      "review_on": "2026-10-13",
+      "source": "Pilot ledger D-04"
+    },
+    {
+      "id": "I-05",
+      "category": "issue",
+      "title": "Test printer backlog cleared",
+      "status": "closed",
+      "review_on": "2026-10-01",
+      "source": "Pilot ledger I-05"
+    }
+  ]
+}

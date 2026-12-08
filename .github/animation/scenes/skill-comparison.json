@@ -1,0 +1,43 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["RAID Log"],
+    "description": "Check open records at the review date and bring selected flags to the decision meeting.",
+    "result": {
+      "label": "Claude register audit",
+      "value": "3 flagged records",
+      "detail": "2 overdue reviews and 1 missing owner."
+    },
+    "draft": {
+      "label": "Project register",
+      "headline": "Regional depot dispatch pilot",
+      "rows": [
+        ["Review date", "15 Oct 2026"],
+        ["Open records", "4 of 5"],
+        ["Selected for review", "D-04 and R-01"]
+      ],
+      "note": "The third flagged item stays in the full audit.",
+      "highlight": true
+    },
+    "slide": {
+      "eyebrow": "Depot dispatch pilot / Decision review",
+      "headline": "Confirm the carrier cutover date",
+      "exhibit": {
+        "type": "summary",
+        "details": [
+          ["D-04 · Dependency", "Carrier acceptance precedes cutover"],
+          ["Owner", "Carrier liaison"],
+          ["Recorded next step", "Request written carrier acceptance"]
+        ]
+      },
+      "note": "Sources: Pilot ledger D-04 and Decision notes D1–D2."
+    },
+    "flow": [
+      "Audit the supplied log",
+      "Select flags for review",
+      "Export editable PowerPoint with Oria"
+    ]
+  }
+}

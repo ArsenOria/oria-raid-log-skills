@@ -1,0 +1,8 @@
+{
+  "project": "Workshop booking update",
+  "as_of": "2024-02-29",
+  "items": [
+    {"id": "W-01", "category": "assumption", "status": "open", "title": "Weekend cover can use the current rota"},
+    {"id": "W-02", "category": "dependency", "status": "open", "title": "Publish after venue approval", "owner": "Coordinator", "review_on": "2024-02-29", "source": "Agenda, row W-02"}
+  ]
+}
